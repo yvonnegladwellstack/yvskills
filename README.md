@@ -1,5 +1,50 @@
 # yvskills
 
+A Claude Skills collection to untangle "I want to act but I can't."
+
+## Action Coach
+
+Behavioral coaching based on Adlerian psychology × MBTI.
+
+Built for people for whom "just do it" doesn't work. Through dialogue, it identifies the real reason you can't move and walks you to the first concrete step.
+
+### Install
+
+```
+npx skills add yvonnegladwellstack/yvskills -g --all
+```
+
+Or copy `action-coach/SKILL.md` into `.claude/skills/action-coach/`.
+
+### Usage
+
+In Claude Code, type `/action-coach`, or trigger words like "I can't move", "I want to but...".
+
+### What it does
+
+- Detects the real reason you can't act from 6 signal patterns
+- Inspects the "subject" running in your head
+- Separates the tasks of fear (Adlerian task separation)
+- Co-designs "the next single physical action"
+
+### What it doesn't do
+
+- Doesn't say "you can do it"
+- Doesn't tell you which direction to go
+- Doesn't stop at analysis
+
+### ⚠️ Disclaimer
+
+This skill is a dialogue tool inspired by Adlerian psychology. It is not a substitute for professional psychological counseling.
+
+## License
+
+MIT
+
+---
+
+# yvskills（日本語）
+
 「やりたいのに動けない」を解きほぐすための Claude Skills コレクション。
 
 ## Action Coach
